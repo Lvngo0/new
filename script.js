@@ -90,7 +90,7 @@ form.addEventListener("submit", async event => {
     return;
   }
 
-  const score = answers.reduce((total, answer, i) => total + (answer === quiz[i].answer ? 1 : 0), 0);
+  const score = answers.reduce((total, answer, i) => total + (answer === quiz[i].answer ? 20 : 0), 0);
   const submission = {
     studentName,
     answers: answers.map((answer, i) => ({
