@@ -100,7 +100,7 @@ form.addEventListener("submit", async event => {
       isCorrect: answer === quiz[i].answer
     })),
     score,
-    total: quiz.length,
+    total: 100,
     submittedAt: new Date().toISOString()
   };
 
@@ -127,8 +127,8 @@ form.addEventListener("submit", async event => {
   resultPanel.hidden = false;
   resultPanel.innerHTML = `
     <h4>${escapeHTML(studentName)}님의 학습 결과</h4>
-    <div class="score">${score} <span style="font-size:14px;color:#8993a1">/ ${quiz.length}점</span></div>
-    <p>${score === 5 ? "완벽합니다! 기본 매개변수의 개념을 잘 이해했습니다." : score >= 3 ? "좋습니다! 틀린 문제의 해설을 다시 확인해 보세요." : "괜찮습니다. 학습 내용을 다시 읽고 한 번 더 복습해 보세요."}</p>
+    <div class="score">${score} <span style="font-size:14px;color:#8993a1">/ 100점</span></div>
+    <p>${score === 100 ? "완벽합니다! 기본 매개변수의 개념을 잘 이해했습니다." : score >= 3 ? "좋습니다! 틀린 문제의 해설을 다시 확인해 보세요." : "괜찮습니다. 학습 내용을 다시 읽고 한 번 더 복습해 보세요."}</p>
     <div class="result-list">${quiz.map((q, i) => `<div>문제 ${i + 1}: ${answers[i] === q.answer ? "정답" : "오답"} · ${escapeHTML(q.explanation)}</div>`).join("")}</div>
     <p style="margin-top:14px">${escapeHTML(saveMessage)}</p>
   `;
