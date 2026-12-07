@@ -1,5 +1,5 @@
 // Google Apps Script 웹 앱 URL을 입력하면 제출 결과가 Google Sheets에 저장됩니다.
-const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbynOlFfd-jHQ80Kb11LFd5gv0g1TFhdRNHr4QifTR6_t-ScRrspp1dNVunyOA1Y41BE_Q/exec";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyJf05lokoimkwwrTFxOQj4o1feMZc3LktMBiT4ITdbQuO9kFNEogmCZdi4DyO2P32Xtg/exec";
 
 const quiz = [
   {
