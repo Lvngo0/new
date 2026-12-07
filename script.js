@@ -72,7 +72,8 @@ renderQuestions();
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
-  const studentName = document.getElementById("studentName").value.trim();
+ const studentId = document.getElementById("studentId").value.trim();
+const studentName = document.getElementById("studentName").value.trim();
   if (!studentName) {
     document.getElementById("studentName").focus();
     return;
