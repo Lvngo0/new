@@ -93,7 +93,8 @@ const studentName = document.getElementById("studentName").value.trim();
 
   const score = answers.reduce((total, answer, i) => total + (answer === quiz[i].answer ? 20 : 0), 0);
   const submission = {
-    studentName,
+    studentId,
+  studentName,
     answers: answers.map((answer, i) => ({
       question: i + 1,
       selected: String.fromCharCode(65 + answer),
